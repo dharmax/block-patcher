@@ -19,6 +19,14 @@
   },
   "author": "dharmax",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dharmax/block-patcher.git"
+  },
+  "bugs": {
+    "url": "https://github.com/dharmax/block-patcher/issues"
+  },
+  "homepage": "https://github.com/dharmax/block-patcher#readme",
   "devDependencies": {
     "@types/node": "^22.0.0",
     "esbuild": "^0.28.0",
